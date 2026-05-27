@@ -203,7 +203,7 @@ Now run it:
 
 ./program
 
-# Libaries used- 
+# Libaries used--
 
 The program uses the following C++ standard libraries:
 
