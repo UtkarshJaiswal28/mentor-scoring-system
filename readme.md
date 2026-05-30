@@ -205,7 +205,7 @@ Now run it:
 
 # Libaries used--
 
-The program uses the following C++ standard libraries:
+The program uses the following C++ libraries -
 
 - iostream
 
